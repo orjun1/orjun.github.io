@@ -1,10 +1,223 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>আমার প্রথম ওয়েবসাইট</title>
+    <title>আমার প্রথম ওয়েবসা<!DOCTYPE html><html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>রিপোর্টের শিরোনাম — লেখকের নাম</title>
+  <meta name="description" content="একটি পরিচ্ছন্ন, প্রফেশনাল, একক-ফাইল HTML রিপোর্ট টেমপ্লেট।" />
+  <style>
+    /* ---------- Theme ---------- */
+    :root {
+      --bg: #0b0f14;
+      --card: #121821;
+      --muted: #8aa4b6;
+      --text: #e6eef6;
+      --primary: #4ca3ff;
+      --accent: #7af0c1;
+      --border: #1f2a37;
+      --code-bg: #0f141b;
+    }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font: 16px/1.65 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text); background: radial-gradient(1200px 800px at 20% -10%, #0f1521, transparent), var(--bg);
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+    /* ---------- Header ---------- */
+    header.report-header { padding: 32px 0 8px; border-bottom: 1px solid var(--border); }
+    .badge { display: inline-block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; }
+    h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin: 12px 0 6px; }
+    .subtitle { color: var(--muted); font-size: 18px; margin: 0 0 12px; }
+    .meta { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .meta span { display: inline-flex; align-items: center; gap: 6px; }
+    /* ---------- Cards / Sections ---------- */
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0)); border: 1px solid var(--border); border-radius: 16px; padding: 20px; box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+    section { margin: 24px 0; }
+    h2 { font-size: 24px; margin: 0 0 10px; border-left: 3px solid var(--primary); padding-left: 10px; }
+    h3 { font-size: 18px; margin: 18px 0 8px; }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 6px 0 12px 24px; }
+    .lead { font-size: 18px; color: var(--text); }/* ---------- Table of contents ---------- */
+nav.toc { position: relative; }
+nav.toc .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+nav.toc a { display: block; background: var(--card); border: 1px solid var(--border); padding: 10px 12px; border-radius: 12px; color: var(--muted); }
+nav.toc a:hover { color: var(--text); border-color: var(--primary); }
+
+/* ---------- Tables ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; min-width: 520px; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+th { text-align: left; color: var(--muted); font-weight: 600; background: #111722; position: sticky; top: 0; }
+tr:hover td { background: rgba(255,255,255,0.02); }
+
+/* ---------- Code / Figure ---------- */
+pre, code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; overflow: auto; }
+figure { margin: 0; }
+figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; text-align: center; }
+.figure { border: 1px dashed var(--border); border-radius: 12px; padding: 18px; text-align: center; background: #0f1521; }
+
+/* ---------- Callouts ---------- */
+.callout { border: 1px solid var(--border); border-left: 4px solid var(--accent); background: #0e1722; border-radius: 12px; padding: 12px 14px; }
+.muted { color: var(--muted); }
+
+/* ---------- Footer ---------- */
+footer { margin: 28px 0 48px; color: var(--muted); text-align: center; border-top: 1px solid var(--border); padding-top: 16px; }
+
+/* ---------- Print Styles ---------- */
+@media print {
+  body { background: #fff; color: #000; }
+  .container { max-width: none; padding: 0; }
+  header.report-header, footer { border-color: #e5e7eb; color: #111; }
+  .badge, .meta, .muted { color: #555 !important; }
+  .card, nav.toc a { background: #fff; border-color: #e5e7eb; box-shadow: none; }
+  h2 { border-left-color: #111; }
+  a { color: #000; text-decoration: underline; }
+  .page-break { break-after: page; }
+}
+
+  </style>
 </head>
 <body>
-    <h1>হ্যালো, এইটা আমার GitHub ওয়েবসাইট!</h1>
-    <p>এই সাইটটা আমি GitHub Pages দিয়ে বানিয়েছি।</p>
-</body>
+  <div class="container">
+    <!-- Header -->
+    <header class="report-header">
+      <span class="badge">Report</span>
+      <h1>রিপোর্টের শিরোনাম</h1>
+      <p class="subtitle">ছোট সাবটাইটেল বা প্রোজেক্টের নাম</p>
+      <div class="meta">
+        <span>লেখক: <strong>আপনার নাম</strong></span>
+        <span>তারিখ: <strong>২০২৫-০৮-৩১</strong></span>
+        <span>ভার্সন: <strong>v1.0</strong></span>
+      </div>
+    </header><!-- Executive Summary -->
+<section id="summary" class="card">
+  <h2>এক্সিকিউটিভ সামারি</h2>
+  <p class="lead">এই অংশে সংক্ষেপে পুরো রিপোর্টের সারমর্ম লিখুন—সমস্যা, পদ্ধতি, প্রধান ফলাফল এবং পরবর্তী পদক্ষেপ। ৪–৬ লাইনের মধ্যে রাখলে পড়তে সুবিধা হবে।</p>
+</section>
+
+<!-- Table of Contents -->
+<section>
+  <h2>সূচিপত্র</h2>
+  <nav class="toc">
+    <div class="grid">
+      <a href="#intro">১. ভূমিকা</a>
+      <a href="#method">২. পদ্ধতি</a>
+      <a href="#results">৩. ফলাফল</a>
+      <a href="#discussion">৪. আলোচনা</a>
+      <a href="#conclusion">৫. উপসংহার</a>
+      <a href="#references">তথ্যসূত্র</a>
+      <a href="#appendix">অ্যাপেন্ডিক্স</a>
+    </div>
+  </nav>
+</section>
+
+<!-- Introduction -->
+<section id="intro" class="card">
+  <h2>১. ভূমিকা</h2>
+  <p>এখানে প্রেক্ষাপট, উদ্দেশ্য, সমস্যা বিবৃতি এবং কাজের স্কোপ লিখুন। প্রয়োজন হলে লক্ষ্য/উদ্দেশ্য তালিকা দিন:</p>
+  <ul>
+    <li>উদ্দেশ্য–১</li>
+    <li>উদ্দেশ্য–২</li>
+    <li>উদ্দেশ্য–৩</li>
+  </ul>
+  <div class="callout">
+    <strong>নোট:</strong> প্রয়োজনে <code>.page-break</code> ক্লাস কোনো সেকশনে যোগ করলে প্রিন্টে নতুন পাতায় যাবে।
+  </div>
+</section>
+
+<!-- Methodology -->
+<section id="method" class="card">
+  <h2>২. পদ্ধতি</h2>
+  <h3>২.১ ডেটা সংগ্রহ</h3>
+  <p>ডেটার উৎস, সময়কাল, স্যাম্পল সাইজ ইত্যাদি সংক্ষেপে লিখুন।</p>
+  <h3>২.২ বিশ্লেষণ পদ্ধতি</h3>
+  <p>কোন কোন অ্যালগরিদম/স্ট্যাটিস্টিক্স/টুল ব্যবহার করেছেন তা উল্লেখ করুন। উদাহরণ:</p>
+  <pre><code># উদাহরণ কনফিগ (ছোট কোড ব্লক)
+
+metric = "accuracy" cv_folds = 5 </code></pre> </section>
+
+<!-- Results -->
+<section id="results" class="card">
+  <h2>৩. ফলাফল</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>মেট্রিক</th>
+          <th>মডেল A</th>
+          <th>মডেল B</th>
+          <th>মন্তব্য</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Accuracy</td>
+          <td>0.92</td>
+          <td>0.88</td>
+          <td>মডেল A উৎকৃষ্ট</td>
+        </tr>
+        <tr>
+          <td>F1-Score</td>
+          <td>0.90</td>
+          <td>0.85</td>
+          <td>সুষম পারফরম্যান্স</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figure class="figure" style="margin-top:12px;">
+    <img src="" alt="চার্ট/ডায়াগ্রাম প্লেসহোল্ডার" style="max-width:100%; height:auto; display:none;" />
+    <figcaption>চিত্র–১: এখানে ছবির ক্যাপশন লিখুন (প্রয়োজনে উপরের img এ src যোগ করুন)।</figcaption>
+  </figure>
+</section>
+
+<!-- Discussion -->
+<section id="discussion" class="card">
+  <h2>৪. আলোচনা</h2>
+  <p>ফলাফলের ব্যাখ্যা, সীমাবদ্ধতা, এবং তুলনামূলক বিশ্লেষণ লিখুন।</p>
+  <ul>
+    <li>কেন এই ফলাফল গুরুত্বপূর্ণ</li>
+    <li>কোথায় উন্নতির সুযোগ আছে</li>
+    <li>ভবিষ্যৎ কাজের দিকনির্দেশ</li>
+  </ul>
+</section>
+
+<!-- Conclusion -->
+<section id="conclusion" class="card">
+  <h2>৫. উপসংহার</h2>
+  <p>মূল শিক্ষা/টেকঅ্যাওয়ে ৩–৫টি পয়েন্টে দিন:</p>
+  <ol>
+    <li>প্রধান টেকঅ্যাওয়ে–১</li>
+    <li>প্রধান টেকঅ্যাওয়ে–২</li>
+    <li>প্রধান টেকঅ্যাওয়ে–৩</li>
+  </ol>
+</section>
+
+<!-- References -->
+<section id="references" class="card">
+  <h2>তথ্যসূত্র</h2>
+  <p class="muted">[১] লেখক, শিরোনাম, প্রকাশক/জার্নাল, বছর। DOI/লিংক (যদি থাকে)</p>
+  <p class="muted">[২] …</p>
+</section>
+
+<!-- Appendix -->
+<section id="appendix" class="card page-break">
+  <h2>অ্যাপেন্ডিক্স</h2>
+  <p>অতিরিক্ত টেবিল, কাঁচা ফলাফল, বা সেটআপ নির্দেশিকা এখানে দিন।</p>
+</section>
+
+<footer>
+  © <span id="year"></span> আপনার নাম — সকল অধিকার সংরক্ষিত।
+</footer>
+
+  </div>  <script>
+    // Dynamic year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script></body>
 </html>
